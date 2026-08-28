@@ -2,7 +2,7 @@ VerifyNG
 
 AI-powered beneficiary data verification for social protection programs
 
-Built for [Hackathon Name] — Vertical AI: Public Sector & Governance
+Built for RIL HACKATHON — Vertical AI: Public Sector & Governance
 
 The Problem
 
