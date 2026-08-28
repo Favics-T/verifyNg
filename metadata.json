@@ -1,0 +1,6 @@
+{
+  "name": "VerifyNG",
+  "description": "Government beneficiary data verification portal with AI-simulated outbound verification calls and automated auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
